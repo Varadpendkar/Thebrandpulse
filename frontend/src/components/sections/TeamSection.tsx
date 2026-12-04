@@ -11,11 +11,11 @@ export function TeamSection() {
             <h2 className="section-title">Meet the founders</h2>
           </div>
           <p className="lead lg:col-span-7 lg:pt-10">
-            Four co-founders from Pune covering AI, engineering, data, business analysis and growth. Every project gets the whole team.
+            Three co-founders from Pune covering AI, engineering, data, business analysis and growth. Every project gets the whole team.
           </p>
         </div>
 
-        <ul className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {TEAM.map((member) => (
             <li key={member.id} className="card flex flex-col p-6">
               <div

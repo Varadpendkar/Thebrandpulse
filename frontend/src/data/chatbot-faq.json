@@ -122,8 +122,8 @@
     {
       "id": "faq_017",
       "question": "Who is on the BrandPulse team?",
-      "answer": "Four co-founders from Pune: Varad (AI/ML engineer), Abhijeet (business and technology, with experience at EY and Bajaj Finance), Atharva (data science and automation, co-founder of Quagster) and Yash (business development).",
-      "triggerKeywords": ["team", "founders", "who are you", "varad", "abhijeet", "atharva", "yash", "people"]
+      "answer": "Three co-founders from Pune: Varad (AI/ML engineer), Abhijeet (business and technology, with experience at EY and Bajaj Finance) and Atharva (data science and automation, co-founder of Quagster).",
+      "triggerKeywords": ["team", "founders", "who are you", "varad", "abhijeet", "atharva", "people"]
     },
     {
       "id": "faq_018",

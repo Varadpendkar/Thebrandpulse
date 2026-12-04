@@ -43,19 +43,6 @@ export const TEAM = [
       { label: "GitHub", href: "https://github.com/Atharva-Kulkarni-694" },
     ],
   },
-  {
-    id: "yash",
-    number: "04",
-    domain: "GROWTH",
-    name: "Yash",
-    tag: "The Connector",
-    role: "Business Development",
-    bio: "Looks after new clients and partnerships, and is often your first point of contact at BrandPulse.",
-    skills: ["Client Relationships", "Partnerships", "Sales", "Market Research"],
-    links: [
-      { label: "LinkedIn", href: "https://www.linkedin.com/in/yash-gupta-87b225258/" },
-    ],
-  },
 ] as const
 
 export type TeamMember = (typeof TEAM)[number]
