@@ -6,7 +6,7 @@ import { SERVICES } from '../../data/services'
 import { SERVICE_ICONS } from '../../data/serviceIcons'
 
 const PROOF_POINTS = [
-  'Four co-founders, one team',
+  'Three co-founders, one team',
   'Experience across EY and Bajaj Finance',
   '20+ projects built across the team',
 ]
