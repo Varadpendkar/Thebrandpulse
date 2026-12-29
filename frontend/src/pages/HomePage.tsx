@@ -1,8 +1,6 @@
 import React from 'react'
-import { Hero } from '../components/sections/Hero'
-import { ProblemStatement } from '../components/sections/ProblemStatement'
-import { AnatomyServiceCards } from '../components/sections/AnatomyServiceCards'
-import { WhyUs } from '../components/sections/WhyUs'
+import { HomeShop } from '../components/home3d/HomeShop'
+import { ServicePicker } from '../components/sections/ServicePicker'
 import { ProcessSection } from '../components/sections/ProcessSection'
 import { TeamSection } from '../components/sections/TeamSection'
 import { CtaSection } from '../components/sections/CtaSection'
@@ -10,25 +8,19 @@ import { CtaSection } from '../components/sections/CtaSection'
 export const HomePage: React.FC = () => {
   return (
     <main>
-      {/* 1. Hero: headline, CTAs and the service list */}
-      <Hero />
+      {/* 1. The 3D shop: hero, six rooms, whole shop at night */}
+      <HomeShop />
 
-      {/* 2. Approach: one-line philosophy and who we work with */}
-      <ProblemStatement />
+      {/* 2. Your problem: pick one, see where we would start */}
+      <ServicePicker />
 
-      {/* 3. Services: six service cards linking to their pages */}
-      <AnatomyServiceCards />
-
-      {/* 4. Why us: team facts and three differentiators */}
-      <WhyUs />
-
-      {/* 5. Process: four steps from first call to launch */}
+      {/* 3. How we work: four short steps */}
       <ProcessSection />
 
-      {/* 6. Team: the four founders with bios and links */}
+      {/* 4. Team: three promises, then the founders with one real project each */}
       <TeamSection />
 
-      {/* 7. Call to action */}
+      {/* 5. Let's talk */}
       <CtaSection />
     </main>
   )

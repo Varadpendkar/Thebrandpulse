@@ -1,0 +1,11 @@
+{
+  "_note": "Camera shots in Blender coordinates (Z up, shop front faces -Y). Used by the website and by 3d/home-shop/scripts.",
+  "hero": { "pos": [7.4, -18.9, 6.8], "target": [0.0, -0.75, 2.4], "fov": 28.5 },
+  "marketing": { "pos": [-4.6, -11.5, 2.5], "target": [-1.35, -2.0, 1.75], "fov": 28 },
+  "ai": { "pos": [0.3, -7.6, 1.95], "target": [-1.2, -0.5, 1.36], "fov": 26 },
+  "erp": { "pos": [2.9, -7.2, 2.7], "target": [2.15, 0.1, 1.25], "fov": 23.5 },
+  "crm": { "pos": [0.8, -6.6, 4.4], "target": [-0.05, -0.1, 3.76], "fov": 23.5 },
+  "product": { "pos": [-1.5, -5.2, 4.55], "target": [-2.36, 0.0, 3.68], "fov": 22 },
+  "consulting": { "pos": [2.9, -5.2, 5.05], "target": [2.2, -0.1, 3.6], "fov": 22 },
+  "finale": { "pos": [-6.4, -18.8, 5.0], "target": [0.0, -0.75, 2.4], "fov": 29 }
+}

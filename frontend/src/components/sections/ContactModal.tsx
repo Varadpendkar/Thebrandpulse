@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { X, CheckCircle2, ArrowRight, ArrowLeft, Loader2, Send, Mail } from 'lucide-react'
 import { useAppStore } from '../../store/useAppStore'
 import { SITE, gmailComposeUrl, mailtoUrl } from '../../data/site'
@@ -38,6 +38,13 @@ export const ContactModal: React.FC = () => {
   // Set when the brief could not be sent to the API, so the visitor sends it by email instead.
   const [needsEmail, setNeedsEmail] = useState(false)
   const [errorMessage, setErrorMessage] = useState('')
+
+  useEffect(() => {
+    if (!isContactModalOpen) return
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') closeContactModal() }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [isContactModalOpen, closeContactModal])
 
   if (!isContactModalOpen) return null
 

@@ -1,0 +1,9 @@
+{
+  "_note": "Camera shots in Blender coordinates (Z up, front faces -Y). Used by the website and by 3d/product-desk/scripts.",
+  "hero": { "pos": [4.6, -14.2, 6.2], "target": [0.0, -0.4, 1.25], "fov": 30.5 },
+  "sketch": { "pos": [-1.55, -2.25, 3.05], "target": [-1.98, 0.62, 0.74], "fov": 33 },
+  "try": { "pos": [-1.1, -5.4, 1.8], "target": [-1.68, -1.4, 0.82], "fov": 25 },
+  "build": { "pos": [0.5, -4.9, 3.15], "target": [0.82, 0.5, 1.66], "fov": 38 },
+  "keys": { "pos": [2.0, -4.5, 1.6], "target": [2.36, -1.35, 0.8], "fov": 37 },
+  "finale": { "pos": [-3.8, -14.2, 5.4], "target": [0.0, -0.4, 1.25], "fov": 30.5 }
+}

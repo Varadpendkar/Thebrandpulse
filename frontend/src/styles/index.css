@@ -1,12 +1,14 @@
 @import './tokens.css';
+@import '../components/home3d/home-shop.css';
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
+  /* clip, not hidden: hidden on body stops position: sticky from working */
   html, body {
-    overflow-x: hidden;
+    overflow-x: clip;
     background-color: var(--c-paper);
     color: var(--c-ink);
     font-family: var(--font-sans);

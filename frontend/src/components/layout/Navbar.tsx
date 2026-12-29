@@ -3,11 +3,10 @@ import { Menu, X } from 'lucide-react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { useAppStore } from '../../store/useAppStore'
 import { scrollToId } from '../../lib/lenis'
+import { BrandLogo, BrandMark } from '../ui/BrandLogo'
 
 const NAV_LINKS = [
   { label: 'Services', id: 'services' },
-  { label: 'Approach', id: 'problem-statement' },
-  { label: 'Why us', id: 'why-us' },
   { label: 'Process', id: 'process' },
   { label: 'Team', id: 'team' },
 ]
@@ -59,15 +58,13 @@ export const Navbar: React.FC = () => {
         <button
           onClick={handleLogoClick}
           aria-label="BrandPulse home"
-          className="flex items-center gap-2 rounded"
+          className="flex items-center gap-3 rounded"
         >
-          <span aria-hidden="true" className="flex h-7 w-7 items-center justify-center rounded-md bg-accent">
-            <span className="h-2.5 w-2.5 rounded-full bg-paper" />
-          </span>
-          <span className="font-serif text-xl font-semibold tracking-tight text-ink">BrandPulse</span>
+          <BrandMark className="h-8 w-auto" />
+          <BrandLogo className="h-[34px] w-auto" />
         </button>
 
-        <nav aria-label="Main navigation" className="hidden md:flex items-center gap-8">
+        <nav aria-label="Main navigation" className="hidden md:flex items-center gap-5 lg:gap-8">
           {NAV_LINKS.map((link) => (
             <button
               key={link.id}

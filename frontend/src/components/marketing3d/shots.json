@@ -1,0 +1,9 @@
+{
+  "_note": "Camera shots in Blender coordinates (Z up, front faces -Y). Used by the website and by 3d/marketing-street/scripts.",
+  "hero": { "pos": [4.6, -14.2, 6.2], "target": [0.0, -0.4, 1.1], "fov": 30.5 },
+  "post": { "pos": [-0.8, -1.98, 1.7], "target": [-2.05, 0.5, 0.92], "fov": 42 },
+  "search": { "pos": [-1.2, -7.4, 1.9], "target": [-2.0, -1.8, 0.85], "fov": 21 },
+  "visit": { "pos": [0.35, -4.2, 2.0], "target": [0.72, 0.0, 1.12], "fov": 39 },
+  "track": { "pos": [2.3, -3.35, 1.55], "target": [2.58, -0.95, 0.86], "fov": 46 },
+  "finale": { "pos": [-3.8, -14.2, 5.4], "target": [0.0, -0.4, 1.1], "fov": 30.5 }
+}

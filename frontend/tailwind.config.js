@@ -6,6 +6,10 @@ export default {
   ],
   theme: {
     extend: {
+      screens: {
+        // Text beside the 3D scene: desktop, tablet landscape, phone landscape
+        side: { raw: '(min-width: 1024px), (min-width: 640px) and (orientation: landscape)' },
+      },
       // Modern editorial palette. Components use these names, never raw hex.
       colors: {
         paper: '#F7F5F0',

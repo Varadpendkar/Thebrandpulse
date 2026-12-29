@@ -5,10 +5,9 @@ import { scrollToId } from '../../lib/lenis'
 import { SERVICES } from '../../data/services'
 import { TEAM } from '../../data/team'
 import { SITE } from '../../data/site'
+import { BrandLogo, BrandMark } from '../ui/BrandLogo'
 
 const COMPANY_LINKS = [
-  { label: 'Approach', id: 'problem-statement' },
-  { label: 'Why us', id: 'why-us' },
   { label: 'Process', id: 'process' },
   { label: 'Team', id: 'team' },
 ]
@@ -30,7 +29,10 @@ export const Footer: React.FC = () => {
       <div className="page-container">
         <div className="grid grid-cols-1 gap-10 border-b border-white/10 pb-12 md:grid-cols-12">
           <div className="md:col-span-4">
-            <p className="font-serif text-2xl font-semibold text-white">BrandPulse</p>
+            <div className="flex items-center gap-3.5">
+              <BrandMark onDark className="h-[38px] w-auto" />
+              <BrandLogo onDark className="h-10 w-auto" />
+            </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed">
               Websites, software, AI and marketing for startups, business owners, students and individuals.
             </p>

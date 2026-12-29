@@ -1,7 +1,7 @@
 import { Handshake, Wallet, Eye } from 'lucide-react'
 
 const STATS = [
-  { value: '4', label: 'Co-founders on every project', detail: 'Engineering, AI and data, business analysis and client growth.' },
+  { value: '3', label: 'Co-founders on every project', detail: 'Engineering, AI and data, business analysis and client growth.' },
   { value: '20+', label: 'Projects across the team', detail: 'AI, data, web, IoT and consulting work from our own portfolios.' },
   { value: '6', label: 'Services under one roof', detail: 'From your first website to AI, ERP and CRM systems.' },
 ]
@@ -34,7 +34,7 @@ export const WhyUs = () => {
             <h2 className="section-title">A small team that treats your project like its own</h2>
           </div>
           <p className="lead lg:col-span-7 lg:pt-10">
-            We are a young team of four from Pune, taking on our first clients. That means you get our full attention, honest advice and people who care about your result.
+            We are a young team of three from Pune, taking on our first clients. That means you get our full attention, honest advice and people who care about your result.
           </p>
         </div>
 

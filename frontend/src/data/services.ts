@@ -121,7 +121,7 @@ export const SERVICES: ServiceData[] = [
       context: 'Personal project',
       problem: 'Exploring a new dataset by hand (cleaning it, finding patterns and writing up what it means) takes hours of repetitive work.',
       approach: 'A tool that cleans and encodes a raw dataset, runs the analysis automatically and uses an LLM to explain the findings in plain language, through a simple Gradio interface.',
-      relevance: 'The same approach powers the AI tools we build for clients: take messy information, automate the busywork, and give people clear answers.',
+      relevance: 'We use the same approach for the AI tools we build: take messy information, automate the busywork, and give people clear answers.',
       link: { label: 'View on GitHub', href: 'https://github.com/Varadpendkar/LLM-Data-Explorer' }
     },
     ctaHeadline: 'Have a task you wish a computer could do for you?',
@@ -263,7 +263,7 @@ export const SERVICES: ServiceData[] = [
       context: 'Personal project',
       problem: 'Most people lack a simple, data-driven view of their finances, and generic budgeting advice ignores their situation.',
       approach: 'A full-stack web app: a React dashboard collects five monthly figures, a Flask API scores them with a machine learning model, and an LLM writes personalised recommendations. Results are charted and saved for comparison.',
-      relevance: 'It shows the full path we follow for clients: understand the problem, design the screens, build the frontend and backend, and ship it.',
+      relevance: 'It covers the same steps we would follow for you: understand the problem, design the screens, build the frontend and backend, and ship it.',
       link: { label: 'View on GitHub', href: 'https://github.com/abhijeet2028/Finance_health_preditor' }
     },
     ctaHeadline: 'Have an idea you want to build?',

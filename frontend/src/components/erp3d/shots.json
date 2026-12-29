@@ -1,0 +1,9 @@
+{
+  "_note": "Camera shots in Blender coordinates (Z up, front faces -Y). Used by the website and by 3d/erp-stockroom/scripts.",
+  "hero": { "pos": [4.6, -14.2, 6.2], "target": [0.0, -0.4, 1.15], "fov": 30.5 },
+  "gather": { "pos": [-1.75, -4.0, 2.75], "target": [-2.15, -0.95, 0.72], "fov": 36 },
+  "stock": { "pos": [-0.4, -4.0, 2.85], "target": [-0.45, 0.6, 1.0], "fov": 42 },
+  "bill": { "pos": [1.0, -4.9, 1.75], "target": [1.45, -1.6, 0.88], "fov": 32 },
+  "board": { "pos": [2.0, -1.95, 1.9], "target": [2.12, 1.0, 1.48], "fov": 45 },
+  "finale": { "pos": [-3.8, -14.2, 5.4], "target": [0.0, -0.4, 1.15], "fov": 30.5 }
+}

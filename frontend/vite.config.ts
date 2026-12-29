@@ -9,7 +9,7 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks: {
-          'three-vendor': ['three', '@react-three/fiber', '@react-three/drei'],
+          'three-vendor': ['three'],
           'motion-vendor': ['framer-motion', 'gsap', 'lenis'],
           'react-vendor': ['react', 'react-dom', 'react-router-dom', 'zustand'],
         },

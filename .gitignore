@@ -8,7 +8,7 @@ dist/
 build/
 .vercel
 creative-claude-given-web-skills/
-Images/
+/Images/
 Claude_Skills_for_website_building/
 
 # Environment variables & local secrets

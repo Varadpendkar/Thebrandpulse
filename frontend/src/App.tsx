@@ -8,6 +8,12 @@ import { Footer } from './components/layout/Footer'
 import { BrandPulseChatbot } from './components/ui/BrandPulseChatbot'
 import { ContactModal } from './components/sections/ContactModal'
 import { HomePage } from './pages/HomePage'
+import { AiSolutionsPage } from './pages/AiSolutionsPage'
+import { DigitalMarketingPage } from './pages/DigitalMarketingPage'
+import { ProductBuildingPage } from './pages/ProductBuildingPage'
+import { ErpSystemsPage } from './pages/ErpSystemsPage'
+import { CrmSystemsPage } from './pages/CrmSystemsPage'
+import { StrategicConsultingPage } from './pages/StrategicConsultingPage'
 import { ServiceSubPage } from './pages/ServiceSubPage'
 
 function AppContent() {
@@ -30,6 +36,12 @@ function AppContent() {
       <div key={location.pathname}>
         <Routes location={location}>
           <Route path="/" element={<HomePage />} />
+          <Route path="/services/ai-solutions" element={<AiSolutionsPage />} />
+          <Route path="/services/digital-marketing" element={<DigitalMarketingPage />} />
+          <Route path="/services/product-building" element={<ProductBuildingPage />} />
+          <Route path="/services/erp-systems" element={<ErpSystemsPage />} />
+          <Route path="/services/crm-systems" element={<CrmSystemsPage />} />
+          <Route path="/services/strategic-consulting" element={<StrategicConsultingPage />} />
           <Route path="/services/:slug" element={<ServiceSubPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>

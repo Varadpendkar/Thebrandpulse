@@ -4,7 +4,7 @@
     "tagline": "We Build Brands People Can't Ignore",
     "description": "We turn your idea into products, brands, and systems that work, for startups, business owners, students and individuals.",
     "location": "Pune, India",
-    "email": "varadpendkar@gmail.com"
+    "email": "thebrandpulse01@gmail.com"
   },
   "smallTalk": [
     {
@@ -134,7 +134,7 @@
     {
       "id": "faq_019",
       "question": "How do I contact BrandPulse?",
-      "answer": "Email us at varadpendkar@gmail.com or use any Book a Call button on this site to send us your project details.",
+      "answer": "Email us at thebrandpulse01@gmail.com or use any Book a Call button on this site to send us your project details.",
       "triggerKeywords": ["contact", "email", "reach out", "phone", "whatsapp"],
       "cta": "Book a free call"
     },
@@ -148,10 +148,10 @@
     {
       "id": "faq_021",
       "question": "What makes BrandPulse different?",
-      "answer": "You work directly with the four founders who build your project, with no middlemen. We cover tech, AI, marketing and business under one roof, scope work to your budget, and show you working progress early so you can give feedback.",
+      "answer": "You work directly with the three founders who build your project, with no middlemen. We cover tech, AI, marketing and business under one roof, scope work to your budget, and show you working progress early so you can give feedback.",
       "triggerKeywords": ["different", "why brandpulse", "why choose", "competitors", "unique", "why you"]
     }
   ],
-  "fallback": "Good question! I don't have that detail here, but the team can answer it on a free call, or you can email us at varadpendkar@gmail.com.",
+  "fallback": "Good question! I don't have that detail here, but the team can answer it on a free call, or you can email us at thebrandpulse01@gmail.com.",
   "greeting": "Hey! I'm the BrandPulse assistant. Ask me about our services, how we work, pricing or the team, and I'll give you a straight answer."
 }

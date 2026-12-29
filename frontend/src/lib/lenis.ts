@@ -52,6 +52,8 @@ export const scrollToId = (id: string) => {
   const target = document.getElementById(id)
   if (target) {
     if (lenis) {
+      // Measure first: right after a page change it still has the old page's height and would stop short
+      lenis.resize()
       lenis.scrollTo(target, { offset: -70, duration: 1.3 })
     } else {
       target.scrollIntoView({ behavior: 'smooth' })

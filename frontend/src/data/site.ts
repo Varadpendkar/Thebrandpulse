@@ -4,7 +4,7 @@ export const SITE = {
   location: 'Pune, India',
   // Shared inbox until BrandPulse has its own domain email.
   // Do not use brandpulse.in: that domain belongs to an unrelated agency.
-  email: 'varadpendkar@gmail.com',
+  email: 'thebrandpulse01@gmail.com',
 } as const
 
 export function gmailComposeUrl(to: string, subject = '', body = ''): string {
