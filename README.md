@@ -1,57 +1,151 @@
-# BrandPulse — We Build Brands People Can't Ignore.
- 
-Live site: [https://thebrandpulse.vercel.app](https://thebrandpulse.vercel.app)
+<div align="center">
 
-Websites, software, AI, marketing, ERP and CRM for startups, business owners, students and individuals. Built by a four-founder team in Pune.
+<a href="https://thebrandpulse.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/logo-dark.svg">
+    <img src="docs/readme/logo-light.svg" alt="BrandPulse" width="420">
+  </picture>
+</a>
 
----
+<br><br>
 
-## ⚡ Stack & Architecture
+**Your business, upgraded one room at a time.**
 
-- **Frontend**: React 18 + Vite + TypeScript + Tailwind CSS
-- **Smooth Scroll**: Lenis driven by the GSAP ticker
-- **Routing**: React Router v6 (`/services/[slug]` sub-pages)
-- **Design Language**: Modern editorial — warm off-white `#F7F5F0`, ink `#15181D`, deep green accent `#1F5C4A`, Fraunces headings + Inter body. Colors and fonts live in `frontend/tailwind.config.js`; shared button, card and label styles in `frontend/src/styles/index.css`.
-- **Backend**: FastAPI (Python 3) with Chatbot endpoint (`POST /api/chat`) and inquiry lead pipeline (`POST /api/contact`)
-- **Telemetry**: Vercel Analytics + PostHog integration
+Websites, software, AI, marketing, ERP and CRM for growing businesses.<br>
+Built by three founders in Pune, India.
 
----
+[**Visit the site**](https://thebrandpulse.vercel.app) &nbsp;·&nbsp; [Email us](mailto:thebrandpulse01@gmail.com) &nbsp;·&nbsp; [Run it locally](#run-it-locally)
 
-## 🏛️ Section Flow & Structure
+[![CI](https://github.com/Varadpendkar/Thebrandpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/Varadpendkar/Thebrandpulse/actions/workflows/ci.yml)
 
-1. **Hero**: headline, two CTAs (`Book a free call`, `Explore services`) and a list of the six services.
-2. **Approach**: *"Most businesses have good ideas. Few have the tools to act on them. We build those tools."* plus who we work with.
-3. **Services**: 6 service cards, each linking to its page:
-   - `AI Solutions` (`/services/ai-solutions`)
-   - `Digital Marketing` (`/services/digital-marketing`)
-   - `Product Building` (`/services/product-building`)
-   - `ERP Systems` (`/services/erp-systems`)
-   - `CRM Systems` (`/services/crm-systems`)
-   - `Strategic Consulting` (`/services/strategic-consulting`)
-4. **Why Us**: team facts and three differentiators.
-5. **Process**: four steps (`Understand` / `Plan and quote` / `Build` / `Launch and support`).
-6. **Team**: the four founders with bios, skills and portfolio links.
-7. **CTA Section**: book a free call or email us.
-8. **Footer + Floating Chatbot**: assistant answering questions from `frontend/src/data/chatbot-faq.json`.
+<a href="https://thebrandpulse.vercel.app"><img src="docs/readme/home.webp" alt="The BrandPulse home page: a 3D shop with a room for each service" width="100%"></a>
 
----
+</div>
 
-## 🚀 Development & Commands
+## The idea
 
-Please Check The System Configs.
+Most agency sites list their services. This one shows them. The home page is a small 3D shop, and each room is something we build. Every service then has its own scene, set in a sample pottery shop called Mitti & Co., and scrolling tells the story step by step.
+
+| | | |
+|:---:|:---:|:---:|
+| [<img src="docs/readme/ai.webp" alt="AI Solutions page">](https://thebrandpulse.vercel.app/services/ai-solutions) | [<img src="docs/readme/marketing.webp" alt="Digital Marketing page">](https://thebrandpulse.vercel.app/services/digital-marketing) | [<img src="docs/readme/product.webp" alt="Product Building page">](https://thebrandpulse.vercel.app/services/product-building) |
+| **AI Solutions**<br>The counter | **Digital Marketing**<br>The street | **Product Building**<br>The work desk |
+| [<img src="docs/readme/erp.webp" alt="ERP Systems page">](https://thebrandpulse.vercel.app/services/erp-systems) | [<img src="docs/readme/crm.webp" alt="CRM Systems page">](https://thebrandpulse.vercel.app/services/crm-systems) | [<img src="docs/readme/consulting.webp" alt="Strategic Consulting page">](https://thebrandpulse.vercel.app/services/strategic-consulting) |
+| **ERP Systems**<br>The stockroom | **CRM Systems**<br>The front desk | **Strategic Consulting**<br>The planning room |
+
+Mitti & Co., its customers and its numbers are samples, not a real client.
+
+## How it is built
+
+| Part | Tools |
+|---|---|
+| Site | React 18, TypeScript, Vite, Tailwind CSS |
+| 3D scenes | three.js, loaded only when needed |
+| 3D models | Built from Python scripts in Blender, with light and shadow saved into the textures |
+| Scrolling | Lenis and GSAP |
+| Contact form | Web3Forms once its key is set, with email as the backup |
+| Hosting | Vercel |
+
+The scenes adapt to phone, tablet and desktop. Visitors who prefer reduced motion get still pictures instead.
+
+## Run it locally
+
+You need Node.js 20.
 
 ```bash
-# Frontend
-cd frontend
+git clone https://github.com/Varadpendkar/Thebrandpulse.git
+cd Thebrandpulse/frontend
 npm install
-npm run dev          # Start local dev server
-npm run type-check   # Run TypeScript validation
-npm run build        # Build production bundle
+npm run dev
+```
 
-# Backend
+Then open http://localhost:5173.
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | Starts the site with live reload |
+| `npm run type-check` | Checks the code for type errors |
+| `npm run build` | Makes the production build in `dist/` |
+| `npm run preview` | Serves that build on your computer |
+
+## Where things are
+
+```text
+frontend/
+  src/pages/              Home and the six service pages
+  src/components/*3d/     One folder per scene: camera stops, story text, movement
+  src/components/scene3d/ Code shared by all scenes
+  src/components/sections Problem picker, process, team, contact form
+  src/data/               Services, team, contact details, chatbot answers
+  public/models/          3D models used by the site
+3d/                       Blender scripts and artwork that make those models
+backend/                  Optional FastAPI server, not used by the live site
+```
+
+**Common edits**
+
+| To change | Edit |
+|---|---|
+| Email address or form key | `frontend/src/data/site.ts` |
+| Founders and their projects | `frontend/src/data/team.ts` |
+| Service details | `frontend/src/data/services.ts` |
+| Chatbot answers | `frontend/src/data/chatbot-faq.json` |
+| Colours and fonts | `frontend/tailwind.config.js` |
+
+<details>
+<summary><b>Contact form</b></summary>
+<br>
+
+The form can send enquiries straight to our inbox through [Web3Forms](https://web3forms.com). To turn that on, set `formKey` in `frontend/src/data/site.ts`. The key is public by design and can only deliver to the inbox it was made for.
+
+If the key is empty or sending fails, the form offers to send the same details by email, so an enquiry is not lost.
+
+To use the FastAPI server instead, set `VITE_API_URL` to its address before building.
+
+</details>
+
+<details>
+<summary><b>Rebuilding a 3D scene</b></summary>
+<br>
+
+Each folder in `3d/` has a README with its own steps. In short, the numbered scripts build the model, bake the light, render the still pictures and package everything for the site. You need Blender 5.
+
+Rendered images and `.blend` files are not in this repository because the scripts recreate them.
+
+</details>
+
+<details>
+<summary><b>Running the optional backend</b></summary>
+<br>
+
+```bash
 cd backend
-python -m venv venv
+python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
+
+Settings such as `RESEND_API_KEY` and `NOTIFICATION_EMAIL` go in `backend/.env`. Never commit that file.
+
+</details>
+
+## Deployment
+
+Every push to `main` is type-checked and built by GitHub Actions, and published by Vercel.
+
+## The team
+
+| Founder | Ask about | Links |
+|---|---|---|
+| **Varad** | AI and smart tools | [Portfolio](https://varadpendkar.vercel.app) · [GitHub](https://github.com/Varadpendkar) |
+| **Abhijeet** | Planning your idea | [Portfolio](https://abhijeet-warale.vercel.app) · [GitHub](https://github.com/abhijeet2028) |
+| **Atharva** | Data and automation | [Portfolio](https://atharvakulkarniport.netlify.app) · [GitHub](https://github.com/Atharva-Kulkarni-694) |
+
+<div align="center">
+<br>
+
+**Have an idea or a problem to solve?**<br>
+The first call is free: [thebrandpulse01@gmail.com](mailto:thebrandpulse01@gmail.com)
+
+</div>

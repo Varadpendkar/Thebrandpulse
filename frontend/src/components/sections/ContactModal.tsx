@@ -3,6 +3,7 @@ import { X, CheckCircle2, ArrowRight, ArrowLeft, Loader2, Send, Mail } from 'luc
 import { useAppStore } from '../../store/useAppStore'
 import { SITE, gmailComposeUrl, mailtoUrl } from '../../data/site'
 import { SERVICES } from '../../data/services'
+import { sendEnquiry } from '../../lib/enquiry'
 
 const DEFAULT_BUDGET = 'Not sure yet, help me scope it'
 
@@ -35,7 +36,7 @@ export const ContactModal: React.FC = () => {
 
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [isSuccess, setIsSuccess] = useState(false)
-  // Set when the brief could not be sent to the API, so the visitor sends it by email instead.
+  // Set when the brief could not be sent, so the visitor sends it by email instead.
   const [needsEmail, setNeedsEmail] = useState(false)
   const [errorMessage, setErrorMessage] = useState('')
 
@@ -80,7 +81,7 @@ export const ContactModal: React.FC = () => {
     setStep(2)
   }
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     if (!formData.brief.trim()) {
       setErrorMessage('Add a short description of your project.')
@@ -89,30 +90,12 @@ export const ContactModal: React.FC = () => {
 
     setErrorMessage('')
 
-    // Without a deployed backend there is nowhere to post the brief, so hand it to the visitor's email.
-    const apiUrl = import.meta.env.VITE_API_URL as string | undefined
-    if (!apiUrl) {
-      setNeedsEmail(true)
-      return
-    }
-
+    const isBot = new FormData(e.currentTarget).has('botcheck')
     setIsSubmitting(true)
-    try {
-      const res = await fetch(`${apiUrl}/api/contact`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
-      })
-      if (res.ok) {
-        setIsSuccess(true)
-      } else {
-        setNeedsEmail(true)
-      }
-    } catch {
-      setNeedsEmail(true)
-    } finally {
-      setIsSubmitting(false)
-    }
+    const sent = await sendEnquiry(formData, isBot)
+    setIsSubmitting(false)
+    if (sent) setIsSuccess(true)
+    else setNeedsEmail(true)
   }
 
   const resetForm = () => {
@@ -296,6 +279,11 @@ export const ContactModal: React.FC = () => {
                     className={inputClass}
                   />
                 </div>
+
+                {/* Hidden from people. Only bots tick it, and those messages are dropped. */}
+                <input type="checkbox" name="botcheck" tabIndex={-1} aria-hidden="true" className="hidden" />
+
+                <p className="text-sm text-muted">We only use your details to reply to you.{SITE.formKey && ' The form is delivered by Web3Forms.'}</p>
 
                 <div className="flex gap-3">
                   <button type="button" onClick={() => setStep(1)} className="btn-secondary">
